@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Distribueret-labyrintspil.iml" filepath="$PROJECT_DIR$/Distribueret-labyrintspil.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Netvaerksspil/Netvaerksspil.iml" filepath="$PROJECT_DIR$/Netvaerksspil/Netvaerksspil.iml" />
+    </modules>
+  </component>
+</project>
